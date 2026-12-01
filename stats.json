@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "scope": "public",
  "since": 2023,
- "year_contributions": 237,
- "contributions": 436,
- "commits": 396,
+ "year_contributions": 239,
+ "contributions": 438,
+ "commits": 398,
  "prs": 12,
  "prs_merged": 11,
  "reviews": 0,
@@ -18,7 +18,7 @@
  "languages": [
   {
    "name": "Python",
-   "pct": 93.7
+   "pct": 93.6
   },
   {
    "name": "TypeScript",
@@ -26,7 +26,7 @@
   },
   {
    "name": "JavaScript",
-   "pct": 2.3
+   "pct": 2.4
   },
   {
    "name": "Java",
@@ -601,7 +601,8 @@
   0,
   2,
   5,
-  2
+  4,
+  0
  ],
  "calendar_start": "2025-11-30"
 }
