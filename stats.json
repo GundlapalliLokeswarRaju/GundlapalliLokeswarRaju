@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "scope": "public",
  "since": 2023,
- "year_contributions": 251,
+ "year_contributions": 249,
  "contributions": 450,
  "commits": 409,
  "prs": 12,
@@ -244,13 +244,6 @@
   }
  ],
  "calendar": [
-  0,
-  0,
-  0,
-  0,
-  0,
-  2,
-  0,
   0,
   0,
   0,
@@ -614,7 +607,8 @@
   0,
   5,
   0,
+  0,
   0
  ],
- "calendar_start": "2025-11-30"
+ "calendar_start": "2025-12-07"
 }
