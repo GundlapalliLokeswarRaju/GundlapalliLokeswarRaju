@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "scope": "public",
  "since": 2023,
  "year_contributions": 270,
@@ -244,13 +244,6 @@
   }
  ],
  "calendar": [
-  0,
-  0,
-  0,
-  0,
-  0,
-  0,
-  0,
   0,
   1,
   4,
@@ -614,7 +607,8 @@
   4,
   2,
   3,
-  2
+  2,
+  0
  ],
- "calendar_start": "2025-12-07"
+ "calendar_start": "2025-12-14"
 }
