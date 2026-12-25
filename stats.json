@@ -2,9 +2,9 @@
  "updated": "2026-12-25",
  "scope": "public",
  "since": 2023,
- "year_contributions": 297,
- "contributions": 505,
- "commits": 464,
+ "year_contributions": 300,
+ "contributions": 506,
+ "commits": 465,
  "prs": 12,
  "prs_merged": 11,
  "reviews": 0,
@@ -26,7 +26,7 @@
   },
   {
    "name": "JavaScript",
-   "pct": 4.6
+   "pct": 4.7
   },
   {
    "name": "Java",
@@ -34,6 +34,14 @@
   }
  ],
  "auto_projects": [
+  {
+   "name": "inteligent-invoice-agent",
+   "description": null,
+   "url": "https://github.com/GundlapalliLokeswarRaju/inteligent-invoice-agent",
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
   {
    "name": "new_cicd_adf",
    "description": null,
@@ -176,14 +184,6 @@
    "url": "https://github.com/GundlapalliLokeswarRaju/test_cicd",
    "stars": 0,
    "language": "Dockerfile",
-   "topics": []
-  },
-  {
-   "name": "ruchi",
-   "description": null,
-   "url": "https://github.com/GundlapalliLokeswarRaju/ruchi",
-   "stars": 0,
-   "language": null,
    "topics": []
   },
   {
@@ -613,7 +613,7 @@
   6,
   3,
   13,
-  7
+  10
  ],
  "calendar_start": "2025-12-21"
 }
